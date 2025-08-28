@@ -1,0 +1,898 @@
+[
+    {
+      "_id": "1",
+      "brand_name": "Adidas",
+      "rating": 4.7,
+      "brand_img": "https://img.logo.dev/adidas.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "description": "Adidas offers premium sportswear and footwear designed for performance and style. From running shoes to workout gear, enjoy exclusive discounts on innovative and comfortable athletic wear.",
+      "brand_logo": "https://img.logo.dev/adidas.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "ADIDAS20",
+          "description": "Enjoy 20% off on all footwear.",
+          "expiry_date": "2024-06-30",
+          "condition": "Applicable on selected items only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "FREESHIPADIDAS",
+          "description": "Enjoy free shipping on all orders.",
+          "expiry_date": "2024-05-15",
+          "condition": "Valid in select regions",
+          "coupon_type": "Free Shipping"
+        }
+      ],
+      "shop_Link": "https://www.adidas.com/us",
+      "category": "Sportswear",
+      "isSaleOn": true,
+      "totalCoupons": 7
+    },
+    {
+      "_id": "2",
+      "brand_name": "Amazon",
+      "rating": 4.7,
+      "description": "Amazon offers millions of products with fast delivery, exclusive deals, and Prime benefits. Shop electronics, fashion, home goods, and more with convenience and competitive prices.",
+      "brand_img": "https://img.logo.dev/amazon.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_logo": "https://img.logo.dev/amazon.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "AMAZON20",
+          "description": "Get $20 off on selected items.",
+          "expiry_date": "2023-10-30",
+          "condition": "Prime members only",
+          "coupon_type": "Fixed Discount"
+        },
+        {
+          "coupon_code": "PRIMEDAY",
+          "description": "Extra 10% off during Prime Day.",
+          "expiry_date": "2023-10-10",
+          "condition": "Applicable on all products",
+          "coupon_type": "Percentage Discount"
+        }
+      ],
+      "shop_Link": "https://www.amazon.com",
+      "category": "E-commerce",
+      "isSaleOn": true,
+      "totalCoupons": 5
+    },
+    {
+      "_id": "3",
+      "brand_name": "Walmart",
+      "rating": 4.3,
+      "description": "Walmart provides everyday low prices on groceries, electronics, and home goods. Enjoy free pickup, price match guarantees, and exclusive deals both in-store and online.",
+      "brand_img": "https://img.logo.dev/walmartchile.cl?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_logo": "https://img.logo.dev/walmartchile.cl?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "WALMART15",
+          "description": "15% off on groceries.",
+          "expiry_date": "2023-11-20",
+          "condition": "In-store only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "FREEPICKUP",
+          "description": "Free pickup on all orders.",
+          "expiry_date": "2023-12-01",
+          "condition": "No minimum purchase",
+          "coupon_type": "Free Pickup"
+        }
+      ],
+      "shop_Link": "https://www.walmart.com",
+      "category": "Retail",
+      "isSaleOn": false,
+      "totalCoupons": 0
+    },
+    {
+      "_id": "4",
+      "brand_name": "Target",
+      "rating": 4.4,
+      "description": "Target offers stylish and affordable products, from home decor to clothing. Enjoy same-day delivery, drive-up pickup, and RedCard savings for a seamless shopping experience.",
+      "brand_img": "https://img.logo.dev/target.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_logo": "https://img.logo.dev/target.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "TARGET25",
+          "description": "25% off on home decor.",
+          "expiry_date": "2023-11-05",
+          "condition": "Online only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "REDCARD",
+          "description": "5% off with Target RedCard.",
+          "expiry_date": "2023-12-31",
+          "condition": "RedCard holders only",
+          "coupon_type": "Percentage Discount"
+        }
+      ],
+      "shop_Link": "https://www.target.com",
+      "category": "Retail",
+      "isSaleOn": false,
+      "totalCoupons": 0
+    },
+    {
+      "_id": "5",
+      "brand_name": "Best Buy",
+      "rating": 4.6,
+      "description": "Best Buy offers the latest electronics, appliances, and tech accessories. Enjoy price match guarantees, Geek Squad support, and flexible financing options for all your tech needs.",
+      "brand_logo": "https://img.logo.dev/bestbuy.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_img": "https://img.logo.dev/bestbuy.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "BESTBUY50",
+          "description": "$50 off on select TVs.",
+          "expiry_date": "2023-11-10",
+          "condition": "In-store pickup only",
+          "coupon_type": "Fixed Discount"
+        },
+        {
+          "coupon_code": "TECH10",
+          "description": "10% off on all tech accessories.",
+          "expiry_date": "2023-12-25",
+          "condition": "Online only",
+          "coupon_type": "Percentage Discount"
+        }
+      ],
+      "shop_Link": "https://www.bestbuy.com",
+      "category": "Electronics",
+      "isSaleOn": true,
+      "totalCoupons": 3
+    },
+    {
+      "_id": "6",
+      "brand_name": "Macy's",
+      "rating": 4.2,
+      "description": "Macy's offers fashion, home goods, and beauty products from top brands. Enjoy exclusive discounts, free shipping, and a seamless shopping experience online or in-store.",
+      "brand_logo": "https://img.logo.dev/macys.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_img": "https://img.logo.dev/macys.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "MACYS20",
+          "description": "20% off on your next purchase.",
+          "expiry_date": "2023-11-30",
+          "condition": "Excludes clearance items",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "FREESHIP",
+          "description": "Enjoy free shipping on all orders.",
+          "expiry_date": "2023-12-15",
+          "condition": "No minimum purchase",
+          "coupon_type": "Free Shipping"
+        }
+      ],
+      "shop_Link": "https://www.macys.com",
+      "category": "Fashion",
+      "isSaleOn": false,
+      "totalCoupons": 0
+    },
+    {
+      "_id": "7",
+      "brand_name": "Nordstrom",
+      "rating": 4.5,
+      "description": "Nordstrom offers luxury fashion, accessories, and beauty products. Enjoy exclusive discounts, free shipping, and exceptional customer service for a premium shopping experience.",
+      "brand_logo": "https://img.logo.dev/nordstrom.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_img": "https://img.logo.dev/nordstrom.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "NORDSTROM15",
+          "description": "15% off on select items.",
+          "expiry_date": "2023-11-25",
+          "condition": "First-time customers only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "ANNIVERSARY",
+          "description": "Extra 10% off during anniversary sale.",
+          "expiry_date": "2023-12-10",
+          "condition": "In-store and online",
+          "coupon_type": "Percentage Discount"
+        }
+      ],
+      "shop_Link": "https://www.nordstrom.com",
+      "category": "Fashion",
+      "isSaleOn": false,
+      "totalCoupons": 0
+    },
+    {
+      "_id": "8",
+      "brand_name": "Home Depot",
+      "rating": 4.4,
+      "description": "Home Depot offers home improvement products, tools, and appliances. Enjoy free delivery on select orders and exclusive discounts for DIY projects and renovations.",
+      "brand_logo": "https://img.logo.dev/homedepot.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_img": "https://img.logo.dev/homedepot.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "HOMEDEPOT10",
+          "description": "10% off on all tools.",
+          "expiry_date": "2023-11-15",
+          "condition": "Online only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "FREEDELIVERY",
+          "description": "Free delivery on orders over $45.",
+          "expiry_date": "2023-12-20",
+          "condition": "Valid for select locations",
+          "coupon_type": "Free Delivery"
+        }
+      ],
+      "shop_Link": "https://www.homedepot.com",
+      "category": "Home Improvement",
+      "isSaleOn": true,
+      "totalCoupons": 8
+    },
+    {
+      "_id": "9",
+      "brand_name": "Lowe's",
+      "rating": 4.3,
+      "description": "Lowe's provides home improvement products, appliances, and tools. Enjoy exclusive discounts for new movers and in-store savings for all your renovation needs.",
+      "brand_logo": "https://img.logo.dev/lowes.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_img": "https://img.logo.dev/lowes.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "LOWES20",
+          "description": "20% off on appliances.",
+          "expiry_date": "2023-11-20",
+          "condition": "In-store only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "MOVING10",
+          "description": "10% off for new movers.",
+          "expiry_date": "2023-12-05",
+          "condition": "Valid with proof of address",
+          "coupon_type": "Percentage Discount"
+        }
+      ],
+      "shop_Link": "https://www.lowes.com",
+      "category": "Home Improvement",
+      "isSaleOn": false,
+      "totalCoupons": 0
+    },
+    {
+      "_id": "10",
+      "brand_name": "Kohl's",
+      "rating": 4.1,
+      "description": "Kohl's offers great deals on clothing, shoes, and home goods. Enjoy exclusive discounts for Kohl's Card holders and free shipping on all orders.",
+      "brand_logo": "https://img.logo.dev/kohls.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "brand_img": "https://img.logo.dev/kohls.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+      "coupons": [
+        {
+          "coupon_code": "KOHLS30",
+          "description": "30% off on your purchase.",
+          "expiry_date": "2023-11-10",
+          "condition": "Kohl's Card holders only",
+          "coupon_type": "Percentage Discount"
+        },
+        {
+          "coupon_code": "FREESHIP",
+          "description": "Enjoy free shipping on all orders.",
+          "expiry_date": "2023-12-25",
+          "condition": "No minimum purchase",
+          "coupon_type": "Free Shipping"
+        }
+      ],
+      "shop_Link": "https://www.kohls.com",
+      "category": "Retail",
+      "isSaleOn": false,
+      "totalCoupons": 0
+    },
+      {
+        "_id": "11",
+        "brand_name": "Sephora",
+        "rating": 4.6,
+        "description": "Sephora offers a wide range of beauty products, including makeup, skincare, and fragrances from top brands. Enjoy exclusive discounts and free gifts with purchases.",
+        "brand_logo": "https://img.logo.dev/sephora.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/sephora.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "SEPHORA15",
+            "description": "15% off for Beauty Insiders.",
+            "expiry_date": "2023-11-15",
+            "condition": "Online only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREEGIFT",
+            "description": "Free gift with any $50 purchase.",
+            "expiry_date": "2023-12-10",
+            "condition": "While supplies last",
+            "coupon_type": "Free Gift"
+          }
+        ],
+        "shop_Link": "https://www.sephora.com",
+        "category": "Beauty",
+        "isSaleOn": true,
+        "totalCoupons": 7
+      },
+      {
+        "_id": "12",
+        "brand_name": "Ulta Beauty",
+        "rating": 4.5,
+        "description": "Ulta Beauty offers a vast selection of makeup, skincare, and fragrances. Enjoy exclusive discounts, free samples, and rewards for loyal customers.",
+        "brand_logo": "https://img.logo.dev/ultrabeautysupplysalon.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/ultrabeautysupplysalon.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "ULTA20",
+            "description": "20% off on your purchase.",
+            "expiry_date": "2023-11-20",
+            "condition": "Excludes prestige brands",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESAMPLE",
+            "description": "Free sample with any order.",
+            "expiry_date": "2023-12-15",
+            "condition": "While supplies last",
+            "coupon_type": "Free Sample"
+          }
+        ],
+        "shop_Link": "https://www.ulta.com",
+        "category": "Beauty",
+        "isSaleOn": false,
+        "totalCoupons": 0
+      },
+      {
+        "_id": "13",
+        "brand_name": "Nike",
+        "rating": 4.7,
+        "description": "Nike offers high-quality sportswear, shoes, and accessories for athletes and fitness enthusiasts. Enjoy exclusive discounts and free shipping on all orders.",
+        "brand_logo": "https://img.logo.dev/nike.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/nike.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "NIKE25",
+            "description": "25% off on select items.",
+            "expiry_date": "2023-11-25",
+            "condition": "Members only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESHIP",
+            "description": "Free shipping on all orders.",
+            "expiry_date": "2023-12-20",
+            "condition": "No minimum purchase",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.nike.com",
+        "category": "Sportswear",
+        "isSaleOn": true,
+        "totalCoupons": 6
+      },
+      {
+        "_id": "14",
+        "brand_name": "Reebok",
+        "rating": 4.6,
+        "brand_img": "https://img.logo.dev/reebok.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "description": "Reebok provides high-performance sportswear and footwear designed for athletes and fitness enthusiasts. Enjoy exclusive discounts and free shipping on select orders.",
+        "brand_logo": "https://img.logo.dev/reebok.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "REEBOK15",
+            "description": "Get 15% off on all training shoes.",
+            "expiry_date": "2024-08-31",
+            "condition": "Valid on selected items only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "REEBOKSHIP",
+            "description": "Free shipping on orders over $60.",
+            "expiry_date": "2024-07-30",
+            "condition": "Applicable in the US and Canada",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.reebok.com",
+        "category": "Sportswear",
+        "isSaleOn": true,
+        "totalCoupons": 5
+      },
+      {
+        "_id": "15",
+        "brand_name": "Under Armour",
+        "rating": 4.4,
+        "description": "Under Armour offers performance sportswear and gear for athletes. Enjoy exclusive discounts for members and free shipping on all orders.",
+        "brand_logo": "https://img.logo.dev/underarmour.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/underarmour.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "UA20",
+            "description": "20% off on your purchase.",
+            "expiry_date": "2023-11-10",
+            "condition": "Members only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESHIP",
+            "description": "Free shipping on all orders.",
+            "expiry_date": "2023-12-15",
+            "condition": "No minimum purchase",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.underarmour.com",
+        "category": "Sportswear",
+        "isSaleOn": false,
+        "totalCoupons": 0
+      },
+      {
+        "_id": "16",
+        "brand_name": "Gap",
+        "rating": 4.2,
+        "description": "Gap offers casual clothing and accessories for men, women, and kids. Enjoy exclusive discounts and free shipping on all orders.",
+        "brand_logo": "https://img.logo.dev/gap.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/gap.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "GAP40",
+            "description": "40% off on your purchase.",
+            "expiry_date": "2023-11-15",
+            "condition": "Online only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESHIP",
+            "description": "Free shipping on all orders.",
+            "expiry_date": "2023-12-20",
+            "condition": "No minimum purchase",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.gap.com",
+        "category": "Fashion",
+        "isSaleOn": true,
+        "totalCoupons": 6
+      },
+      {
+        "_id": "17",
+        "brand_name": "Old Navy",
+        "rating": 4.1,
+        "description": "Old Navy offers affordable and stylish clothing for the whole family. Enjoy exclusive discounts and free shipping on all orders.",
+        "brand_logo": "https://img.logo.dev/oldnavy.com.ph?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/oldnavy.com.ph?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "OLDNAVY50",
+            "description": "50% off on select items.",
+            "expiry_date": "2023-11-20",
+            "condition": "In-store only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESHIP",
+            "description": "Free shipping on all orders.",
+            "expiry_date": "2023-12-25",
+            "condition": "No minimum purchase",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.oldnavy.com",
+        "category": "Fashion",
+        "isSaleOn": true,
+        "totalCoupons": 3
+      },
+      {
+        "_id": "18",
+        "brand_name": "Gucci",
+        "rating": 4.8,
+        "brand_img": "https://img.logo.dev/gucci.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "description": "Gucci offers luxury fashion and timeless designs, including clothing, accessories, and footwear. Enjoy exclusive discounts and VIP benefits for loyal customers.",
+        "brand_logo": "https://img.logo.dev/gucci.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "GUCCI10",
+            "description": "10% off on selected luxury items.",
+            "expiry_date": "2024-09-30",
+            "condition": "Excludes limited editions",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "GUCCIVIP",
+            "description": "Exclusive free shipping for VIP members.",
+            "expiry_date": "2024-12-31",
+            "condition": "VIP members only",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.gucci.com",
+        "category": "Fashion",
+        "isSaleOn": true,
+        "totalCoupons": 3
+      },
+      {
+        "_id": "19",
+        "brand_name": "H&M",
+        "rating": 4.0,
+        "description": "H&M offers trendy and affordable fashion for men, women, and kids. Enjoy exclusive discounts and free shipping on all orders.",
+        "brand_logo": "https://img.logo.dev/hm.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/hm.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "HM30",
+            "description": "30% off on your purchase.",
+            "expiry_date": "2023-11-30",
+            "condition": "In-store and online",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESHIP",
+            "description": "Free shipping on all orders.",
+            "expiry_date": "2023-12-25",
+            "condition": "No minimum purchase",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.hm.com",
+        "category": "Fashion",
+        "isSaleOn": true,
+        "totalCoupons": 4
+      },
+      {
+        "_id": "20",
+        "brand_name": "Zara",
+        "rating": 4.4,
+        "description": "Zara offers high-street fashion and accessories for men, women, and kids. Enjoy exclusive discounts and free shipping on all orders.",
+        "brand_logo": "https://img.logo.dev/zara.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "brand_img": "https://img.logo.dev/zara.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+        "coupons": [
+          {
+            "coupon_code": "ZARA20",
+            "description": "20% off on your purchase.",
+            "expiry_date": "2023-11-10",
+            "condition": "Online only",
+            "coupon_type": "Percentage Discount"
+          },
+          {
+            "coupon_code": "FREESHIP",
+            "description": "Free shipping on all orders.",
+            "expiry_date": "2023-12-15",
+            "condition": "No minimum purchase",
+            "coupon_type": "Free Shipping"
+          }
+        ],
+        "shop_Link": "https://www.zara.com",
+        "category": "Fashion",
+        "isSaleOn": true,
+        "totalCoupons": 3
+      },
+        {
+          "_id": "21",
+          "brand_name": "Forever 21",
+          "rating": 3.9,
+          "description": "Forever 21 offers trendy and affordable clothing and accessories for young adults. Stay stylish with the latest fashion trends at unbeatable prices.",
+          "brand_logo": "https://img.logo.dev/forever21.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/forever21.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "F2150",
+              "description": "50% off on select items.",
+              "expiry_date": "2023-11-15",
+              "condition": "In-store only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-20",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.forever21.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "22",
+          "brand_name": "ASOS",
+          "rating": 4.3,
+          "description": "ASOS offers global fashion for young adults, featuring trendy clothing, accessories, and footwear. Enjoy exclusive discounts and free shipping on all orders.",
+          "brand_logo": "https://img.logo.dev/asos.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/asos.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "ASOS20",
+              "description": "20% off on your purchase.",
+              "expiry_date": "2023-11-20",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-25",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.asos.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "23",
+          "brand_name": "Uniqlo",
+          "rating": 4.2,
+          "description": "Uniqlo offers high-quality, affordable clothing for men, women, and kids. Enjoy timeless designs and exclusive discounts on everyday essentials.",
+          "brand_logo": "https://img.logo.dev/uniqlo.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/uniqlo.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "UNIQLO15",
+              "description": "15% off on your purchase.",
+              "expiry_date": "2023-11-25",
+              "condition": "In-store and online",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-30",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.uniqlo.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "24",
+          "brand_name": "Levi's",
+          "rating": 4.4,
+          "description": "Levi's offers iconic denim and casual wear for men and women. Enjoy timeless styles and exclusive discounts on high-quality clothing.",
+          "brand_logo": "https://img.logo.dev/levi.in?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/levi.in?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "LEVIS30",
+              "description": "30% off on your purchase.",
+              "expiry_date": "2023-11-30",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-25",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.levi.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "25",
+          "brand_name": "Tommy Hilfiger",
+          "rating": 4.5,
+          "description": "Tommy Hilfiger offers classic American style with modern twists. Explore timeless fashion, accessories, and exclusive discounts for a sophisticated wardrobe.",
+          "brand_logo": "https://img.logo.dev/tommy.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/tommy.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "TOMMY25",
+              "description": "25% off on your purchase.",
+              "expiry_date": "2023-11-10",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-15",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.tommyhilfiger.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "26",
+          "brand_name": "Calvin Klein",
+          "rating": 4.3,
+          "description": "Calvin Klein offers modern, minimalist fashion and accessories for men and women. Enjoy sleek designs and exclusive discounts on premium clothing.",
+          "brand_logo": "https://img.logo.dev/calvinklein.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/calvinklein.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "CK20",
+              "description": "20% off on your purchase.",
+              "expiry_date": "2023-11-15",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-20",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.calvinklein.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "27",
+          "brand_name": "Ralph Lauren",
+          "rating": 4.6,
+          "description": "Ralph Lauren offers timeless American style with luxurious clothing and accessories. Enjoy exclusive discounts and free shipping on premium fashion.",
+          "brand_logo": "https://img.logo.dev/ralphlauren.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/ralphlauren.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "RL25",
+              "description": "25% off on your purchase.",
+              "expiry_date": "2023-11-20",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-25",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.ralphlauren.com",
+          "category": "Fashion",
+          "isSaleOn": true,
+          "totalCoupons": 2
+        },
+        {
+          "_id": "28",
+          "brand_name": "Michael Kors",
+          "rating": 4.4,
+          "description": "Michael Kors offers luxury fashion and accessories, including handbags, watches, and clothing. Enjoy exclusive discounts and free shipping on premium products.",
+          "brand_logo": "https://img.logo.dev/michaelkors.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/michaelkors.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "MK30",
+              "description": "30% off on your purchase.",
+              "expiry_date": "2023-11-25",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-30",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.michaelkors.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "29",
+          "brand_name": "Coach",
+          "rating": 4.5,
+          "description": "Coach offers luxury handbags, accessories, and clothing with timeless designs. Enjoy exclusive discounts and free shipping on premium products.",
+          "brand_logo": "https://img.logo.dev/coach.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/coach.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "COACH25",
+              "description": "25% off on your purchase.",
+              "expiry_date": "2023-11-30",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-25",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.coach.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "30",
+          "brand_name": "Kate Spade",
+          "rating": 4.3,
+          "description": "Kate Spade offers playful and sophisticated fashion, including handbags, accessories, and clothing. Enjoy exclusive discounts and free shipping on stylish products.",
+          "brand_logo": "https://img.logo.dev/katespade.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "brand_img": "https://img.logo.dev/katespade.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "KS20",
+              "description": "20% off on your purchase.",
+              "expiry_date": "2023-11-10",
+              "condition": "Online only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "FREESHIP",
+              "description": "Free shipping on all orders.",
+              "expiry_date": "2023-12-15",
+              "condition": "No minimum purchase",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.katespade.com",
+          "category": "Fashion",
+          "isSaleOn": false,
+          "totalCoupons": 0
+        },
+        {
+          "_id": "9",
+          "brand_name": "Puma",
+          "rating": 4.6,
+          "brand_img": "https://img.logo.dev/puma.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "description": "Puma offers innovative and stylish sportswear, sneakers, and accessories for athletes and trendsetters. Enjoy exclusive discounts and free shipping on select orders.",
+          "brand_logo": "https://img.logo.dev/puma.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "PUMA25",
+              "description": "25% off on selected sportswear.",
+              "expiry_date": "2024-09-30",
+              "condition": "Applicable on orders above $50",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "PUMASHIP",
+              "description": "Free shipping on all footwear orders.",
+              "expiry_date": "2024-08-15",
+              "condition": "Valid in the US and Canada",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.puma.com",
+          "category": "Sportswear",
+          "isSaleOn": true,
+          "totalCoupons": 6
+        },
+        {
+          "_id": "32",
+          "brand_name": "ASICS",
+          "rating": 4.7,
+          "brand_img": "https://img.logo.dev/asics.com?size=300&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "description": "ASICS provides performance-driven footwear and apparel designed for athletes and runners. Enjoy exclusive discounts and free shipping on high-quality sportswear.",
+          "brand_logo": "https://img.logo.dev/asics.com?size=30&token=pk_dq7wIZF5TIiOaH5-emcjYQ",
+          "coupons": [
+            {
+              "coupon_code": "ASICS10",
+              "description": "10% off on all running shoes.",
+              "expiry_date": "2024-08-31",
+              "condition": "Valid for new customers only",
+              "coupon_type": "Percentage Discount"
+            },
+            {
+              "coupon_code": "ASICSFAST",
+              "description": "Free express shipping on orders over $100.",
+              "expiry_date": "2024-07-31",
+              "condition": "Applicable in select countries",
+              "coupon_type": "Free Shipping"
+            }
+          ],
+          "shop_Link": "https://www.asics.com",
+          "category": "Sportswear",
+          "isSaleOn": true,
+          "totalCoupons": 9
+        }     
+  ]

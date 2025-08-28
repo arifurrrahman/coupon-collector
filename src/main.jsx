@@ -1,0 +1,17 @@
+import React from 'react'
+import ReactDom from 'react-dom/client'
+import './index.css'
+import { RouterProvider } from 'react-router-dom'
+import router from './Routes/routes';
+import AuthProvider from './Provider/AuthProvider';
+import { HelmetProvider } from 'react-helmet-async';
+
+ReactDom.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <HelmetProvider>
+    <AuthProvider>
+    <RouterProvider router={router}></RouterProvider>
+    </AuthProvider>
+    </HelmetProvider>
+  </React.StrictMode>,
+)

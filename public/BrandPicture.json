@@ -1,0 +1,46 @@
+{
+    "slides": [
+        {
+            "name": "Amazon",
+            "src": "https://i.postimg.cc/bNLX5CV7/amazon-advertising-new-features-and-opportunities-for-brands-60b649c5b5a17.webp",
+            "alt": "img-1",
+            "description": "Amazon, the world's largest online retailer, offers everything from books to electronics, revolutionizing e-commerce and cloud computing."
+        },
+        {
+            "name": "Best Buy",
+            "src": "https://i.postimg.cc/pXJw07RS/Getty-Images-1240761768.webp",
+            "alt": "img-2",
+            "description": "Best Buy is a leading electronics retailer known for its wide selection of tech gadgets, home appliances, and expert services."
+        },
+        {
+            "name": "Nike",
+            "src": "https://i.postimg.cc/jqZ9PfcV/NFS01298-DUBLIN-RETAIL-CENTER-ASSETS-PRE-LAUNCH-1080x1080-V3.jpg",
+            "alt": "img-3",
+            "description": "Nike is a global sportswear giant, famous for its innovative footwear, apparel, and iconic slogan: 'Just Do It'."
+        },
+        {
+            "name": "Nordstrom",
+            "src": "https://i.postimg.cc/dVdX8JZj/Getty-Images-2751522.webp",
+            "alt": "img-4",
+            "description": "Nordstrom is a luxury department store offering high-end fashion, beauty products, and exceptional customer service."
+        },
+        {
+            "name": "ASOS",
+            "src": "https://i.postimg.cc/7Zf51j23/asos-negozio-crisi-del-brand-1200x675.webp",
+            "alt": "img-5",
+            "description": "ASOS is an online fashion retailer catering to young adults with trendy, affordable clothing and a strong focus on sustainability."
+        },
+        {
+            "name": "H&M",
+            "src": "https://i.postimg.cc/fLWCRH6V/J3-TWAE7-IDVJAPJJQO6-MDACPE7-Q.jpg",
+            "alt": "img-6",
+            "description": "H&M is a global fashion retailer known for stylish, affordable clothing and its commitment to sustainable fashion initiatives."
+        },
+        {
+            "name": "Adidas",
+            "src": "https://i.postimg.cc/y89vQ3m8/ss25-adidas-equipment-launch-confirmed-catlp-mh-d-ff2cc07d02.avif",
+            "alt": "img-7",
+            "description": "Adidas is a leading sportswear brand, renowned for its cutting-edge sneakers, athletic gear, and collaborations with top athletes and designers."
+        }
+    ]
+}
